@@ -3400,7 +3400,15 @@
       }
     }, 
     "Open Settings to sign in to iCloud and turn on iCloud for NetNewsWire." : {
-      "comment" : "CloudKit account setup recovery suggestion"
+      "comment" : "CloudKit account setup recovery suggestion", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "打开设置，登录 iCloud 并为 NetNewsWire 启用 iCloud。"
+          }
+        }
+      }
     }, 
     "Open System Preferences" : {
       "comment" : "Open System Preferences", 
@@ -3425,7 +3433,15 @@
       }
     }, 
     "Open System Settings to sign in to iCloud and turn on iCloud for NetNewsWire." : {
-      "comment" : "CloudKit account setup recovery suggestion"
+      "comment" : "CloudKit account setup recovery suggestion", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "打开系统设置，登录 iCloud 并为 NetNewsWire 启用 iCloud。"
+          }
+        }
+      }
     }, 
     "Open Theme Folder" : {
       "comment" : "Open Theme Folder", 
@@ -4287,7 +4303,15 @@
       }
     }, 
     "Sign in to your BazQux account and sync your feeds across your devices. Your username and password will be stored securely in your keychain.\n\nDon’t have a BazQux account?" : {
-      "comment" : "BazQux"
+      "comment" : "BazQux", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "登录你的 BazQux 账户，在设备之间同步订阅。用户名和密码将安全保存在你的钥匙串中。\n\n还没有 BazQux 账户？"
+          }
+        }
+      }
     }, 
     "Sign in to your BazQux account." : {
       "comment" : "BazQux", 
@@ -4301,7 +4325,15 @@
       }
     }, 
     "Sign in to your Feedbin account and sync your feeds across your devices. Your username and password will be stored securely in your keychain.\n\nDon’t have a Feedbin account?" : {
-      "comment" : "Feedbin"
+      "comment" : "Feedbin", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "登录你的 Feedbin 账户，在设备之间同步订阅。用户名和密码将安全保存在你的钥匙串中。\n\n还没有 Feedbin 账户？"
+          }
+        }
+      }
     }, 
     "Sign in to your Feedbin account." : {
       "comment" : "SignIn", 
@@ -4326,10 +4358,26 @@
       }
     }, 
     "Sign in to your FreshRSS instance and sync your feeds across your devices. Your username and password will be stored securely in your keychain.\n\nDon’t have a FreshRSS instance?" : {
-      "comment" : "FreshRSS"
+      "comment" : "FreshRSS", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "登录你的 FreshRSS 服务，在设备之间同步订阅。用户名和密码将安全保存在你的钥匙串中。\n\n还没有 FreshRSS 服务？"
+          }
+        }
+      }
     }, 
     "Sign in to your Inoreader account and sync your feeds across your devices. Your username and password will be stored securely in your keychain.\n\nDon’t have an Inoreader account?" : {
-      "comment" : "Inoreader"
+      "comment" : "Inoreader", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "登录你的 Inoreader 账户，在设备之间同步订阅。用户名和密码将安全保存在你的钥匙串中。\n\n还没有 Inoreader 账户？"
+          }
+        }
+      }
     }, 
     "Sign in to your Inoreader account." : {
       "comment" : "Inoreader", 
@@ -4354,10 +4402,26 @@
       }
     }, 
     "Sign in to your Miniflux instance and sync your feeds across your devices. Your credentials will be stored securely in your keychain.\n\nDon’t have a Miniflux instance?" : {
-      "comment" : "Miniflux"
+      "comment" : "Miniflux", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "登录你的 Miniflux 服务，在设备之间同步订阅。登录凭据将安全保存在你的钥匙串中。\n\n还没有 Miniflux 服务？"
+          }
+        }
+      }
     }, 
     "Sign in to your NewsBlur account and sync your feeds across your devices. Your username and password will be stored securely in your keychain.\n\nDon’t have a NewsBlur account?" : {
-      "comment" : "NewsBlur"
+      "comment" : "NewsBlur", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "登录你的 NewsBlur 账户，在设备之间同步订阅。用户名和密码将安全保存在你的钥匙串中。\n\n还没有 NewsBlur 账户？"
+          }
+        }
+      }
     }, 
     "Sign in to your NewsBlur account." : {
       "comment" : "SignIn", 
@@ -4371,7 +4435,15 @@
       }
     }, 
     "Sign in to your The Old Reader account and sync your feeds across your devices. Your username and password will be stored securely in your keychain.\n\nDon’t have a The Old Reader account?" : {
-      "comment" : "TOR"
+      "comment" : "TOR", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "登录你的 The Old Reader 账户，在设备之间同步订阅。用户名和密码将安全保存在你的钥匙串中。\n\n还没有 The Old Reader 账户？"
+          }
+        }
+      }
     }, 
     "Sign in to your The Old Reader account." : {
       "comment" : "The Old Reader", 
@@ -5341,7 +5413,15 @@
       }
     }, 
     "Username" : {
-      "comment" : "Username"
+      "comment" : "Username", 
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated", 
+            "value" : "用户名"
+          }
+        }
+      }
     }, 
     "Username and password are required." : {
       "comment" : "Credentials Error", 
