@@ -746,6 +746,9 @@
         }
       }
     }, 
+    "Back to Articles" : {
+      "comment" : "Keyboard command: moves keyboard focus from the Next button back to the articles"
+    }, 
     "Behavior" : {
       "comment" : "Behavior", 
       "localizations" : {
@@ -2180,6 +2183,9 @@
         }
       }
     }, 
+    "Go to Next Feed or Folder" : {
+      "comment" : "Keyboard command: activates the Next button after the last article"
+    }, 
     "Go To Settings" : {
       "comment" : "Go To Settings", 
       "localizations" : {
@@ -2688,6 +2694,9 @@
         }
       }
     }, 
+    "Manually only" : {
+      "comment" : "Mark as Read setting: articles are marked read only by the user"
+    }, 
     "Mark Above as Read" : {
       "comment" : "Command", 
       "localizations" : {
@@ -3149,6 +3158,9 @@
           }
         }
       }
+    }, 
+    "Next: %@" : {
+      "comment" : "Button after the last article: goes to the next feed or folder with unread articles"
     }, 
     "No Activity Logged" : {
       "comment" : "Activity log empty state", 
@@ -5561,6 +5573,12 @@
           }
         }
       }
+    }, 
+    "When selected" : {
+      "comment" : "Mark as Read setting: articles are marked read when selected"
+    }, 
+    "When selected or scrolled past" : {
+      "comment" : "Mark as Read setting: articles are marked read when selected or when scrolled off the top of the timeline"
     }, 
     "You can enable NetNewsWire notifications in System Preferences." : {
       "comment" : "Notifications are not enabled.", 
