@@ -23,6 +23,7 @@ enum AppDefaults {
 		static let currentThemeName = "currentThemeName"
 		static let articleContentJavascriptEnabled = "articleContentJavascriptEnabled"
 		static let unreadCountDisplay = "unreadCountDisplay"
+		static let markReadBehavior = "markReadBehavior"
 		static let timelineThumbnailsDisplay = "timelineThumbnailsDisplay"
 		static let timelineFeedIconsDisplay = "timelineFeedIconsDisplay"
 		static let userInterfaceColorPalette = "userInterfaceColorPalette"
@@ -38,6 +39,7 @@ enum AppDefaults {
 		static let timelineShowFullTitles = "timelineShowFullTitles"
 		static let timelineFadeReadArticles = "timelineFadeReadArticles"
 		static let timelineFeedNameAndDateAboveTitle = "timelineFeedNameAndDateAboveTitle"
+		static let timelineShowNextFeedButton = "timelineShowNextFeedButton"
 	}
 
 	/// Registered by both platforms. Each platform’s registerDefaults adds its own.
@@ -47,6 +49,7 @@ enum AppDefaults {
 			Key.timelineGroupByFeed: false,
 			Key.currentThemeName: defaultThemeName,
 			Key.articleContentJavascriptEnabled: true,
+			Key.markReadBehavior: MarkReadBehavior.selection.rawValue,
 			Key.timelineThumbnailsDisplay: TimelineThumbnailsDisplay.none.rawValue,
 			Key.timelineFeedIconsDisplay: TimelineFeedIconsDisplay.automatic.rawValue,
 			Key.userInterfaceColorPalette: UserInterfaceColorPalette.automatic.rawValue,
@@ -131,6 +134,16 @@ enum AppDefaults {
 		set {
 			UserDefaults.standard.set(newValue.rawValue, forKey: Key.unreadCountDisplay)
 			NotificationCenter.default.post(name: .unreadCountDisplaySettingDidChange, object: nil)
+		}
+	}
+
+	static var markReadBehavior: MarkReadBehavior {
+		get {
+			MarkReadBehavior(rawValue: UserDefaults.standard.integer(forKey: Key.markReadBehavior)) ?? .selection
+		}
+		set {
+			UserDefaults.standard.set(newValue.rawValue, forKey: Key.markReadBehavior)
+			NotificationCenter.default.post(name: .markReadBehaviorDidChange, object: nil)
 		}
 	}
 
@@ -287,6 +300,11 @@ enum AppDefaults {
 			UserDefaults.standard.set(newValue, forKey: Key.timelineFeedNameAndDateAboveTitle)
 			NotificationCenter.default.post(name: .timelineFeedNameAndDateAboveTitleDidChange, object: nil)
 		}
+	}
+
+	/// The button after the last article that goes to the next feed or folder with unread articles. Off unless set.
+	static var timelineShowNextFeedButton: Bool {
+		UserDefaults.standard.bool(forKey: Key.timelineShowNextFeedButton)
 	}
 }
 

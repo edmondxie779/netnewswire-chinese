@@ -747,6 +747,10 @@ extension MainWindowController: SidebarDelegate {
 		Self.logger.debug("MainWindowController: sidebarInvalidatedRestorationState")
 		invalidateRestorableState()
 	}
+
+	func sidebar(_: SidebarViewController, markAllAsRead articles: [Article], in objects: [AnyObject]) {
+		regularTimelineViewController?.markAllAsRead(articles, in: objects)
+	}
 }
 
 // MARK: - TimelineContainerViewControllerDelegate
@@ -789,6 +793,14 @@ extension MainWindowController: TimelineContainerViewControllerDelegate {
 
 	func timelineInvalidatedRestorationState(_: TimelineContainerViewController) {
 		invalidateRestorableState()
+	}
+
+	func timelineNextSidebarItemWithUnreadArticles(_: TimelineContainerViewController) -> SidebarItem? {
+		sidebarViewController?.nextSidebarItemWithUnreadArticles(wrappingToTop: true)
+	}
+
+	func timelineRequestedSidebarItemSelection(_: TimelineContainerViewController, sidebarItem: SidebarItem) {
+		sidebarViewController?.selectFeed(sidebarItem)
 	}
 
 }
@@ -865,6 +877,13 @@ extension MainWindowController: NSSearchFieldDelegate {
 extension MainWindowController: ArticleExtractorDelegate {
 
 	func articleExtractionDidFail(with: Error) {
+		// Replace the Loading page with the article’s own content.
+		// <https://github.com/Ranchero-Software/NetNewsWire/issues/5429>
+		if let article = oneSelectedArticle, articleExtractor?.state != .cancelled, detailViewController?.state(for: timelineSourceMode) == .loading {
+			let detailState = DetailState.article(article, restoreArticleWindowScrollY)
+			restoreArticleWindowScrollY = nil
+			detailViewController?.setState(detailState, mode: timelineSourceMode)
+		}
 		makeToolbarValidate()
 	}
 
@@ -1786,6 +1805,7 @@ private extension MainWindowController {
 	}
 
 	func startArticleExtractorForCurrentLink() {
+		articleExtractor?.cancel()
 		if let link = currentLink, let extractor = ArticleExtractor(link, delegate: self) {
 			extractor.process()
 			articleExtractor = extractor
