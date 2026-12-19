@@ -141,6 +141,9 @@
         }
       }
     }, 
+    "Extracting article %@" : {
+      "comment" : "Activity kind — extracting an article for Reader View — %@ is the URL"
+    }, 
     "Favicons" : {
       "comment" : "Activity owner name", 
       "localizations" : {
@@ -303,6 +306,9 @@
           }
         }
       }
+    }, 
+    "Reader View" : {
+      "comment" : "Reader View"
     }, 
     "Receiving sync notification" : {
       "comment" : "Activity kind", 
